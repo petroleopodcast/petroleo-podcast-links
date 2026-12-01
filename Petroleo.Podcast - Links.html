@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petroleo.Podcast | Carreira Offshore</title>
+  <meta name="description" content="Seu mapa para o primeiro embarque offshore. Conteúdo educativo sobre carreira em óleo e gás no Brasil." />
+
+  <!-- Fontes modernas do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuração de cores e tipografia da marca -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petroleo: {
+              dark: '#0B2A3A',
+              mid: '#0F364B',
+              glow: '#13455E',
+            },
+            seguranca: {
+              DEFAULT: '#F28C28',
+              hover: '#ff9d3b',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen bg-[#0B2A3A] text-white font-sans antialiased selection:bg-[#F28C28] selection:text-white flex flex-col items-center justify-between overflow-x-hidden relative">
+
+  <!-- Camada de fundo: iluminação radial suave em tom quente/petróleo no topo + grade técnica discreta -->
+  <div class="fixed inset-0 pointer-events-none -z-10"
+       aria-hidden="true"
+       style="background-image:
+         radial-gradient(ellipse 80% 34% at 50% 0%, rgba(242, 140, 40, 0.12) 0%, rgba(242, 140, 40, 0) 70%),
+         radial-gradient(ellipse 95% 46% at 50% 0%, rgba(20, 69, 94, 0.78) 0%, rgba(11, 42, 58, 0) 78%),
+         linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+         linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+         background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;">
+  </div>
+
+  <!-- Container principal em coluna única centralizada (largura máxima de 440px) -->
+  <main class="w-full max-w-[440px] mx-auto px-5 pt-3 pb-10 flex-1 flex flex-col items-center">
+
+    <!-- Ilustração vetorial discreta de plataforma offshore integrada ao topo -->
+    <div class="w-full mb-1 select-none pointer-events-none" aria-hidden="true">
+      <svg viewBox="0 0 440 124" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+        <defs>
+          <linearGradient id="fadePlataforma" x1="220" y1="6" x2="220" y2="122" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34" />
+            <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+          </linearGradient>
+          <linearGradient id="fadeLaranja" x1="220" y1="6" x2="220" y2="118" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#F28C28" stop-opacity="0.65" />
+            <stop offset="75%" stop-color="#F28C28" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#F28C28" stop-opacity="0.04" />
+          </linearGradient>
+        </defs>
+
+        <!-- Arco técnico sutil ao redor da torre -->
+        <circle cx="220" cy="52" r="38" stroke="url(#fadeLaranja)" stroke-width="0.9" stroke-dasharray="3 3" />
+
+        <!-- Flare e chama no topo da torre -->
+        <path d="M220 17C220 17 224.2 13.4 222.6 9.3C221.6 6.8 219.5 5.8 219.5 5.8C219.5 5.8 220 8.4 218.1 10.4C216.3 12.4 216.9 15.2 220 17Z"
+              fill="#F28C28" fill-opacity="0.24" stroke="#F28C28" stroke-opacity="0.6" stroke-width="1.1" />
+        <line x1="212" y1="22" x2="228" y2="22" stroke="#F28C28" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round" />
+
+        <!-- Torre de perfuração treliçada (Derrick) -->
+        <path d="M208 66L215 22H225L232 66" stroke="url(#fadePlataforma)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M210 54H230M212 42H228M214 31H226" stroke="url(#fadePlataforma)" stroke-width="0.95" />
+        <path d="M209 65L229 54M231 65L211 54M211 54L228 42M229 54L212 42M213 42L226 31M227 42L214 31"
+              stroke="url(#fadeLaranja)" stroke-width="0.9" />
+
+        <!-- Convés principal (Topside) e módulos -->
+        <rect x="146" y="66" width="148" height="10" rx="2" stroke="url(#fadePlataforma)" stroke-width="1.2" />
+        <rect x="158" y="56" width="36" height="10" rx="1.5" stroke="url(#fadePlataforma)" stroke-width="1.1" />
+        <line x1="165" y1="60" x2="187" y2="60" stroke="url(#fadePlataforma)" stroke-width="0.8" />
+        <rect x="242" y="58" width="30" height="8" rx="1.5" stroke="url(#fadePlataforma)" stroke-width="1.1" />
+
+        <!-- Heliponto lateral esquerdo -->
+        <line x1="122" y1="62" x2="146" y2="62" stroke="#F28C28" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+        <line x1="130" y1="62" x2="146" y2="71" stroke="url(#fadePlataforma)" stroke-width="1" />
+
+        <!-- Guindaste lateral direito -->
+        <path d="M278 66V50L308 35" stroke="url(#fadeLaranja)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="308" y1="35" x2="308" y2="55" stroke="url(#fadePlataforma)" stroke-width="0.9" stroke-dasharray="2 2" />
+        <circle cx="308" cy="56.5" r="1.4" stroke="#F28C28" stroke-opacity="0.45" stroke-width="1" />
+
+        <!-- Jaqueta / pernas estruturais no mar com contraventamento treliçado -->
+        <line x1="164" y1="76" x2="158" y2="102" stroke="url(#fadePlataforma)" stroke-width="1.4" />
+        <line x1="184" y1="76" x2="181" y2="102" stroke="url(#fadePlataforma)" stroke-width="1.1" />
+        <line x1="256" y1="76" x2="259" y2="102" stroke="url(#fadePlataforma)" stroke-width="1.1" />
+        <line x1="276" y1="76" x2="282" y2="102" stroke="url(#fadePlataforma)" stroke-width="1.4" />
+
+        <!-- Travessas horizontais e diagonais da jaqueta -->
+        <line x1="162" y1="88" x2="278" y2="88" stroke="url(#fadeLaranja)" stroke-width="1" />
+        <path d="M164 76L182 88M184 76L162 88M256 76L278 88M276 76L258 88M183 82H257"
+              stroke="url(#fadePlataforma)" stroke-width="0.85" />
+
+        <!-- Ondas oceânicas integradas ao fundo -->
+        <path d="M20 102C62 97 94 107 136 102C178 97 204 107 246 102C288 97 318 107 360 102C388 98.5 406 101 420 102"
+              stroke="url(#fadePlataforma)" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M54 110C92 106 124 114 162 110C200 106 230 114 268 110C306 106 338 114 386 110"
+              stroke="url(#fadeLaranja)" stroke-width="1.1" stroke-linecap="round" />
+        <path d="M106 117C146 114 182 120 220 117C258 114 294 120 334 117"
+              stroke="url(#fadePlataforma)" stroke-width="0.95" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <!-- 1. Logotipo vetorial em emblema elegante, título e subtítulo -->
+    <header class="w-full flex flex-col items-center text-center mb-8">
+      <!-- Emblema vetorial da marca -->
+      <div class="w-24 h-24 rounded-3xl bg-gradient-to-b from-[#123F57] to-[#0B2A3A] border border-white/15 shadow-[0_14px_34px_rgba(0,0,0,0.34),inset_0_1px_0_rgba(255,255,255,0.12)] flex items-center justify-center mb-4 p-2.5">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" role="img" aria-label="Logotipo Petroleo.Podcast">
+          <!-- Ondas sonoras laterais à esquerda -->
+          <path d="M27 42C21.5 51.5 21.5 64.5 27 74" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M18 35C10.5 48.5 10.5 67.5 18 81" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+
+          <!-- Ondas sonoras laterais à direita -->
+          <path d="M93 42C98.5 51.5 98.5 64.5 93 74" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M102 35C109.5 48.5 109.5 67.5 102 81" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+
+          <!-- Chama no topo em laranja-segurança -->
+          <path d="M60.5 22C60.5 22 67 16.8 64.6 10.5C63.2 7 60.2 5 60.2 5C60.2 5 61 9.2 58.2 12.2C55.4 15.2 56.2 19.2 60.5 22Z" fill="#F28C28" />
+
+          <!-- Torre de perfuração treliçada no centro -->
+          <rect x="52.5" y="24" width="15" height="3.2" rx="1" fill="#F28C28" />
+          <path d="M55 27.2L49.5 62" stroke="#F28C28" stroke-width="3" stroke-linecap="round" />
+          <path d="M65 27.2L70.5 62" stroke="#F28C28" stroke-width="3" stroke-linecap="round" />
+          <path d="M53.8 36H66.2M52 47H68M50.5 57H69.5" stroke="#F28C28" stroke-width="2" stroke-linecap="round" />
+          <path d="M54.2 28L66 36M65.8 28L54 36M53.5 36L67.5 47M66.5 36L52.5 47M52 47L69 57M68 47L51 57" stroke="#F28C28" stroke-width="1.8" stroke-linecap="round" />
+
+          <!-- Contorno superior do microfone estilizado -->
+          <path d="M42 62V43C42 35.8 46.8 30.5 52 29.2" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M78 62V43C78 35.8 73.2 30.5 68 29.2" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+
+          <!-- Detalhes da grade do microfone -->
+          <line x1="70.5" y1="42" x2="77.5" y2="42" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+          <line x1="71.5" y1="49" x2="77.5" y2="49" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+          <line x1="72.5" y1="56" x2="77.5" y2="56" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+          <!-- Base da cápsula do microfone -->
+          <path d="M42 62H78V66C78 75.9411 69.9411 84 60 84C50.0589 84 42 75.9411 42 66V62Z" fill="#FFFFFF" />
+
+          <!-- Gota de petróleo na base -->
+          <path d="M60 47.5C60 47.5 69.5 58.2 69.5 65.5C69.5 70.75 65.25 75 60 75C54.75 75 50.5 70.75 50.5 65.5C50.5 58.2 60 47.5 60 47.5Z"
+                fill="#F28C28" stroke="#0B2A3A" stroke-width="2.6" stroke-linejoin="round" />
+
+          <!-- Suporte em U e pedestal -->
+          <path d="M35.5 59V66C35.5 79.531 46.469 90.5 60 90.5C73.531 90.5 84.5 79.531 84.5 66V59" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+          <line x1="60" y1="90.5" x2="60" y2="103" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" />
+          <path d="M46 105C46 102.791 47.7909 101 50 101H70C72.2091 101 74 102.791 74 105V106.5H46V105Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+
+      <!-- Título da marca -->
+      <h1 class="font-display text-[26px] sm:text-[28px] font-bold tracking-tight text-white leading-tight">
+        Petroleo.Podcast
+      </h1>
+
+      <!-- Identificador -->
+      <p class="text-xs font-medium tracking-wide text-[#9FC0D1] mt-1">
+        @petroleo.podcast
+      </p>
+
+      <!-- Subtítulo exato -->
+      <p class="text-[15px] sm:text-base font-medium text-white/90 mt-3 max-w-[320px] leading-snug">
+        Seu mapa para o primeiro embarque offshore
+      </p>
+    </header>
+
+    <!-- Seção de Botões Principais -->
+    <section class="w-full flex flex-col items-center space-y-5" aria-label="Links principais">
+
+      <!-- 2. Botão 1 (Superior — Destaque Principal em laranja sólido #F28C28, hover #FF9D3B) -->
+      <div class="w-full flex flex-col items-center">
+        <a href="https://kiwify.app/IS3HA41"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28] hover:bg-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_10px_28px_-6px_rgba(242,140,40,0.55)] hover:shadow-[0_14px_34px_-6px_rgba(255,157,59,0.68)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+          <span class="leading-snug">
+            Jornada 30 Dias rumo ao Offshore — de <s class="opacity-80 font-medium">R$ 97</s> por <strong class="font-extrabold underline decoration-white/65 decoration-2 underline-offset-2">R$ 77</strong>
+          </span>
+          <!-- Ícone sutil de seta -->
+          <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <!-- Legenda em letra pequena abaixo do Botão 1 -->
+        <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+          Cursos, carreira, currículo, entrevista, LinkedIn e plano de 90 dias
+        </p>
+      </div>
+
+      <!-- 3. Botão 2 (Segundo — Destaque Secundário com fundo translúcido alaranjado e borda de 2px em #F28C28) -->
+      <div class="w-full flex flex-col items-center">
+        <a href="https://kiwify.app/haTXfOq"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28]/18 hover:bg-[#F28C28]/28 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_8px_24px_-8px_rgba(242,140,40,0.3)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+          <span class="leading-snug">Kit Primeiro Embarque 2026 — R$ 37</span>
+          <!-- Ícone sutil de seta -->
+          <svg class="w-4 h-4 shrink-0 text-[#F28C28] group-hover:text-[#FF9D3B] transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <!-- Legenda em letra pequena abaixo do Botão 2 -->
+        <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+          Cursos, currículo, vagas e plano de 30 dias
+        </p>
+      </div>
+
+      <!-- 4. Botão 3 (Terceiro — Contorno laranja #F28C28 com fundo transparente/vidro) -->
+      <div class="w-full">
+        <a href="https://forms.gle/d5wAq5xWJhPQ3mnH8"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-white/[0.03] backdrop-blur-sm hover:bg-[#F28C28]/12 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+          <span class="leading-snug">Guia grátis: Primeiro Passo Offshore</span>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Rodapé com redes sociais e aviso educativo -->
+    <footer class="w-full mt-auto pt-12 flex flex-col items-center text-center">
+
+      <!-- 4. Ícones vetoriais (SVG) com área de toque mínima de 44x44px -->
+      <nav class="flex items-center justify-center gap-5 mb-5" aria-label="Redes sociais">
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@petroleo.podcast"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="TikTok"
+           class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-white hover:text-[#ff9d3b] hover:bg-white/5 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/petroleo.podcast"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram"
+           class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-white hover:text-[#ff9d3b] hover:bg-white/5 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@petroleo.podcast"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="YouTube"
+           class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-white hover:text-[#ff9d3b] hover:bg-white/5 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+          </svg>
+        </a>
+      </nav>
+
+      <!-- 5. Texto de rodapé em letra pequena -->
+      <p class="text-xs text-[#C8DCE6]/85 tracking-wide">
+        Conteúdo educativo. Não garantimos vagas.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
