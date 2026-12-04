@@ -183,53 +183,102 @@
       </p>
     </header>
 
-    <!-- Seção de Botões Principais -->
-    <section class="w-full flex flex-col items-center space-y-5" aria-label="Links principais">
+    <!-- Seção de Botões Principais: hierarquia de conversão -->
+    <section class="w-full flex flex-col items-center" aria-label="Ofertas e links">
 
-      <!-- 2. Botão 1 (Superior — Destaque Principal em laranja sólido #F28C28, hover #FF9D3B) -->
-      <div class="w-full flex flex-col items-center">
-        <a href="https://kiwify.app/IS3HA41"
-           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28] hover:bg-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_10px_28px_-6px_rgba(242,140,40,0.55)] hover:shadow-[0_14px_34px_-6px_rgba(255,157,59,0.68)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
-          <span class="leading-snug">
-            Jornada 30 Dias rumo ao Offshore — de <s class="opacity-80 font-medium">R$ 97</s> por <strong class="font-extrabold underline decoration-white/65 decoration-2 underline-offset-2">R$ 77</strong>
-          </span>
-          <!-- Ícone sutil de seta -->
-          <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
+      <p class="text-[13px] sm:text-sm text-[#C8DCE6] text-center mb-5 px-1 leading-relaxed">
+        Escolha pelo ponto em que você está. Os kits saem na hora; a Jornada é o caminho completo.
+      </p>
 
-        <!-- Legenda em letra pequena abaixo do Botão 1 -->
-        <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
-          Cursos, carreira, currículo, entrevista, LinkedIn e plano de 90 dias
+      <div class="w-full flex flex-col items-center space-y-5">
+
+        <!-- 1. Oferta principal: Kit Primeiro Embarque (menor fricção para a 1ª venda) -->
+        <div class="w-full flex flex-col items-center">
+          <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#F28C28] mb-2">
+            Comece por aqui
+          </p>
+          <a href="https://kiwify.app/haTXfOq?utm_source=pp_links&amp;utm_medium=bio&amp;utm_campaign=links&amp;utm_content=kit_primeiro_embarque"
+             class="group w-full min-h-[72px] px-5 py-4 rounded-[16px] bg-[#F28C28] hover:bg-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_10px_28px_-6px_rgba(242,140,40,0.55)] hover:shadow-[0_14px_34px_-6px_rgba(255,157,59,0.68)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+            <span class="leading-snug">Quero o Kit Primeiro Embarque 2026 — R$&nbsp;37</span>
+            <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+            O essencial em PDF, liberado na hora: cursos, currículo, vagas e um plano de 30 dias para o primeiro embarque.
+          </p>
+        </div>
+
+        <!-- 2. Kit de nicho: enfermagem (mesmo ticket, público diferente) -->
+        <div class="w-full flex flex-col items-center">
+          <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#9FC0D1] mb-2">
+            Se você é da enfermagem
+          </p>
+          <a href="https://pay.kiwify.com.br/kftHJQv?utm_source=pp_links&amp;utm_medium=bio&amp;utm_campaign=links&amp;utm_content=kit_enfermagem"
+             class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28]/18 hover:bg-[#F28C28]/28 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_8px_24px_-8px_rgba(242,140,40,0.3)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+            <span class="leading-snug">Quero o Kit Enfermagem Offshore — R$&nbsp;37</span>
+            <svg class="w-4 h-4 shrink-0 text-[#F28C28] group-hover:text-[#FF9D3B] transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+            Para técnicos e enfermeiros: exigências, cursos, Coren e currículo. Entrega digital imediata após o pagamento.
+          </p>
+        </div>
+
+        <!-- 3. Jornada (caminho completo; diferença explícita em relação aos kits) -->
+        <div class="w-full flex flex-col items-center">
+          <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#9FC0D1] mb-2">
+            Quer o caminho completo
+          </p>
+          <a href="https://kiwify.app/IS3HA41?utm_source=pp_links&amp;utm_medium=bio&amp;utm_campaign=links&amp;utm_content=jornada_30_dias"
+             class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28]/18 hover:bg-[#F28C28]/28 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_8px_24px_-8px_rgba(242,140,40,0.3)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+            <span class="leading-snug">Entrar na Jornada 30 Dias — de <s class="opacity-80 font-medium">R$&nbsp;97</s> por <strong class="font-extrabold underline decoration-white/65 decoration-2 underline-offset-2">R$&nbsp;77</strong></span>
+            <svg class="w-4 h-4 shrink-0 text-[#F28C28] group-hover:text-[#FF9D3B] transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+            Além do que está no kit: entrevista, LinkedIn e tarefas guiadas ao longo de 30 dias — não é só o PDF liberado na hora.
+          </p>
+        </div>
+
+        <!-- 4. Serviço avulso: revisão de currículo (preço omitido: o link curto ainda não abre o checkout) -->
+        <div class="w-full flex flex-col items-center">
+          <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#9FC0D1] mb-2">
+            Já tem currículo
+          </p>
+          <a href="https://kiwify.app/g0rylF6?utm_source=pp_links&amp;utm_medium=bio&amp;utm_campaign=links&amp;utm_content=revisao_curriculo"
+             class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-white/[0.04] hover:bg-[#F28C28]/12 border border-[#F28C28]/70 hover:border-[#FF9D3B] text-white font-semibold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+            <span class="leading-snug">Quero a revisão de currículo e LinkedIn</span>
+            <svg class="w-4 h-4 shrink-0 text-[#F28C28] group-hover:text-[#FF9D3B] transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
+            Currículo e textos do LinkedIn reescritos para a função que você busca. Sem promessa de vaga.
+          </p>
+        </div>
+
+        <p class="text-[11px] sm:text-xs text-[#9FC0D1] text-center px-2 leading-relaxed">
+          Produtos pagos com garantia de 7 dias.
         </p>
+
+        <!-- 5. Captura secundária: guia grátis (visual mais discreto, não compete com a venda) -->
+        <div class="w-full flex flex-col items-center pt-1">
+          <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#9FC0D1]/90 mb-2">
+            Ainda está só pesquisando
+          </p>
+          <a href="https://forms.gle/d5wAq5xWJhPQ3mnH8?utm_source=pp_links&amp;utm_medium=bio&amp;utm_campaign=links&amp;utm_content=guia_gratis"
+             class="group w-full min-h-[56px] px-5 py-3 rounded-[16px] bg-white/[0.03] backdrop-blur-sm hover:bg-white/[0.07] border border-white/20 hover:border-white/40 text-white/90 hover:text-white font-medium text-[14px] sm:text-[15px] flex items-center justify-center gap-2.5 text-center transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
+            <span class="leading-snug">Baixar o guia grátis: Primeiro Passo Offshore</span>
+          </a>
+          <p class="text-xs sm:text-[13px] text-[#C8DCE6]/90 text-center mt-2.5 px-2 leading-relaxed">
+            Um primeiro mapa, por e-mail, se você ainda não quer comprar.
+          </p>
+        </div>
+
       </div>
-
-      <!-- 3. Botão 2 (Segundo — Destaque Secundário com fundo translúcido alaranjado e borda de 2px em #F28C28) -->
-      <div class="w-full flex flex-col items-center">
-        <a href="https://kiwify.app/haTXfOq"
-           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-[#F28C28]/18 hover:bg-[#F28C28]/28 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center shadow-[0_8px_24px_-8px_rgba(242,140,40,0.3)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
-          <span class="leading-snug">Kit Primeiro Embarque 2026 — R$ 37</span>
-          <!-- Ícone sutil de seta -->
-          <svg class="w-4 h-4 shrink-0 text-[#F28C28] group-hover:text-[#FF9D3B] transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M4.16669 10H15.8334M15.8334 10L10.8334 5M15.8334 10L10.8334 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-
-        <!-- Legenda em letra pequena abaixo do Botão 2 -->
-        <p class="text-xs sm:text-[13px] text-[#C8DCE6] text-center mt-2.5 px-2 leading-relaxed">
-          Cursos, currículo, vagas e plano de 30 dias
-        </p>
-      </div>
-
-      <!-- 4. Botão 3 (Terceiro — Contorno laranja #F28C28 com fundo transparente/vidro) -->
-      <div class="w-full">
-        <a href="https://forms.gle/d5wAq5xWJhPQ3mnH8"
-           class="group w-full min-h-[64px] px-5 py-3.5 rounded-[16px] bg-white/[0.03] backdrop-blur-sm hover:bg-[#F28C28]/12 border-2 border-[#F28C28] hover:border-[#FF9D3B] text-white font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 text-center transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F28C28] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A3A]">
-          <span class="leading-snug">Guia grátis: Primeiro Passo Offshore</span>
-        </a>
-      </div>
-
     </section>
 
     <!-- Rodapé com redes sociais e aviso educativo -->
