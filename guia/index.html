@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!--
+  =====================================================================
+  LINK DE CHECKOUT DA KIWIFY — TROQUE EM UM SÓ LUGAR
+  Substitua SEU-LINK-AQUI pelo link de checkout do Guia Offshore do Zero.
+  Todos os botões "Quero o guia" usam este valor automaticamente.
+  =====================================================================
+-->
+<script>window.CHECKOUT_KIWIFY = "https://pay.kiwify.com.br/MKMXdiO";</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Offshore do Zero | Petroleo.Podcast</title>
+<meta name="description" content="Guia em PDF de 14 páginas para quem está começando ou pesquisando o trabalho offshore: funções de base, cursos, Brasil x exterior, dicas contra golpe e checklist de próximos passos. Por R$ 9,90.">
+<meta name="theme-color" content="#0A1B2A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Petroleo.Podcast">
+<meta property="og:title" content="Guia Offshore do Zero | Petroleo.Podcast">
+<meta property="og:description" content="Funções de base, cursos, Brasil x exterior e checklist de primeiros passos para quem quer entender o trabalho offshore. PDF de 14 páginas por R$ 9,90.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Capa do Guia Offshore do Zero, do Petroleo.Podcast">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guia Offshore do Zero | Petroleo.Podcast">
+<meta name="twitter:description" content="Funções de base, cursos, Brasil x exterior e checklist de primeiros passos. PDF de 14 páginas por R$ 9,90.">
+<meta name="twitter:image" content="og-image.jpg">
+
+<style>
+:root{--navy:#0A1B2A;--navy2:#10293D;--orange:#E8611A;--amber:#F7A263;--cream:#F4EBD8;--paper:#FBF7EF;--ink:#14283A;--muted:#4E5C68;--line:#E2D6BE;--light:#C9D3DF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Source Sans 3',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.5}
+img{max-width:100%;height:auto;display:block}
+a{color:#B4470C}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0}
+h2{font-weight:800;font-size:clamp(32px,6vw,46px);color:var(--navy)}
+h2::after{content:"";display:block;width:64px;border-top:4px solid var(--orange);margin-top:12px}
+.center h2::after{margin-left:auto;margin-right:auto}
+.kicker{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:15px;color:var(--orange);margin:0 0 10px}
+.lead{color:var(--muted);font-size:18px;margin:16px 0 0}
+section{padding:56px 0}
+.dark{background:var(--navy);color:var(--cream)}
+.dark h2{color:#fff}
+.dark .lead{color:var(--light)}
+.cream{background:var(--paper)}
+
+/* header */
+.topbar{background:var(--navy);border-bottom:1px solid rgba(244,235,216,.12)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.topbar img{width:54px}
+.topbar .handle{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1.5px;color:var(--cream);text-decoration:none;font-size:16px}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:var(--cream);padding:36px 0 48px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:repeating-linear-gradient(180deg,var(--orange) 0 28px,var(--navy) 28px 46px)}
+.hero .grid{display:grid;gap:36px;align-items:center}
+.badge{display:inline-block;border:1.5px solid var(--orange);color:var(--amber);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:2.5px;padding:4px 14px;border-radius:999px;text-transform:uppercase}
+.hero h1{font-weight:800;font-size:clamp(52px,13vw,84px);color:#fff;margin:18px 0 0;letter-spacing:.3px}
+.hero h1 span{color:var(--orange);display:block}
+.hero .sub{font-size:19px;font-weight:400;color:var(--cream);margin:18px 0 0;max-width:34em}
+.hero .rule{width:80px;border-top:4px solid var(--orange);margin:20px 0 0}
+.price{margin:24px 0 0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .v{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:52px;color:#fff;line-height:1}
+.price .n{color:var(--light);font-size:16px}
+.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;font-size:24px;padding:14px 30px;border-radius:8px;text-align:center;box-shadow:0 4px 0 #B4470C;transition:transform .1s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.cta-row{margin-top:20px}
+.cta-row .btn{width:100%;max-width:380px}
+.fine{font-size:14px;color:var(--light);margin:14px 0 0}
+.hero .cover{max-width:300px;margin:0 auto;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45);border:1px solid rgba(244,235,216,.15)}
+
+/* natal (bloco removível) */
+.natal{background:var(--cream);border-left:5px solid var(--orange);border-radius:0 8px 8px 0;padding:14px 18px;margin-top:26px;color:var(--navy)}
+.natal b{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:1.5px;color:var(--orange);font-size:18px}
+.natal p{margin:2px 0 0;font-size:16px}
+
+/* cards */
+.grid2{display:grid;gap:18px;margin-top:28px}
+.box{border:1px solid var(--line);border-radius:10px;padding:22px;background:#fff}
+.box h3{font-size:24px;color:var(--navy);font-weight:800;margin-bottom:12px}
+.box ul{margin:0;padding-left:0;list-style:none}
+.box li{position:relative;padding-left:28px;margin-bottom:10px}
+.box.yes li::before{content:"✓";position:absolute;left:0;color:var(--orange);font-weight:700}
+.box.no{background:var(--paper)}
+.box.no li::before{content:"✕";position:absolute;left:0;color:var(--muted);font-weight:700}
+.cards{display:grid;gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:20px}
+.card .pg{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--orange);font-size:15px}
+.card h3{font-size:24px;color:var(--navy);font-weight:800;margin:4px 0 8px}
+.card p{margin:0;color:var(--ink);font-size:16px}
+
+/* previews */
+.shots{display:grid;gap:24px;margin-top:28px}
+.shot{margin:0;text-align:center}
+.shot img{border-radius:6px;border:1px solid rgba(244,235,216,.2);box-shadow:0 12px 30px rgba(0,0,0,.35);margin:0 auto}
+.shot figcaption{margin-top:10px;color:var(--light);font-size:15px}
+.shot figcaption b{color:#fff}
+
+/* not */
+.notlist{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.notlist li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:0 8px 8px 0;padding:14px 18px}
+.notlist b{color:var(--navy)}
+.note-kit{margin-top:24px;background:var(--cream);border-radius:10px;padding:20px}
+.note-kit b.t{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:1.5px;color:var(--orange);font-size:19px;margin-bottom:4px}
+
+/* products */
+.prods{display:grid;gap:14px;margin-top:28px}
+.prod{border:1px solid rgba(244,235,216,.2);border-radius:10px;padding:18px 20px;background:var(--navy2)}
+.prod h3{font-size:23px;color:#fff;font-weight:800}
+.prod p{margin:6px 0 0;color:var(--light);font-size:16px}
+.btn-outline{display:inline-block;border:2px solid var(--orange);color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;font-size:21px;padding:11px 26px;border-radius:8px;margin-top:26px}
+
+/* faq */
+details{border:1px solid var(--line);border-radius:8px;background:#fff;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:15px 44px 15px 18px;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--orange);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 18px 16px;color:var(--ink)}
+.faq-list{margin-top:28px}
+
+/* final */
+.final{text-align:center}
+.final .price{justify-content:center}
+.final .btn{width:100%;max-width:380px}
+
+footer{background:var(--navy);color:var(--light);padding:32px 0 40px;text-align:center;font-size:15px;border-top:4px solid var(--orange)}
+footer img{width:60px;margin:0 auto 14px}
+footer p{margin:6px 0}
+footer a{color:var(--amber)}
+footer .disc{font-weight:700;color:var(--cream)}
+
+@media (min-width:760px){
+  section{padding:76px 0}
+  .grid2{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .shots{grid-template-columns:repeat(3,1fr);align-items:start}
+  .prods{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  .hero{padding:56px 0 72px}
+  .hero .grid{grid-template-columns:1.15fr .85fr}
+  .hero .cover{max-width:340px}
+  .cta-row .btn{width:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <img src="logo-branca.png" alt="Petróleo Podcast" width="301" height="430">
+    <a class="handle" href="https://petroleopodcast.github.io/petroleo-podcast-links/">@petroleo.podcast</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="badge">Guia de entrada · PDF · 14 páginas</span>
+      <h1>Guia Offshore<span>do Zero</span></h1>
+      <div class="rule"></div>
+      <p class="sub">As funções de base, os cursos, o Brasil e o exterior, e o que fazer primeiro para começar no offshore do jeito certo. Para quem está começando ou pesquisando.</p>
+
+      <!-- INÍCIO BLOCO NATAL (removível): apague daqui até "FIM BLOCO NATAL" depois das festas -->
+      <div class="natal">
+        <b>Comece 2027 no caminho certo</b>
+        <p>Para você dar o primeiro passo, ou para presentear alguém que sonha em trabalhar embarcado.</p>
+      </div>
+      <!-- FIM BLOCO NATAL -->
+
+      <div class="price"><span class="v">R$ 9,90</span><span class="n">pagamento único · PDF entregue pela Kiwify</span></div>
+      <div class="cta-row"><a class="btn checkout" href="#comprar">Quero o guia</a></div>
+      <p class="fine">Conteúdo educativo, sem promessa de emprego.</p>
+    </div>
+    <img class="cover" src="pagina-1.jpg" alt="Capa do Guia Offshore do Zero" width="662" height="936">
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section>
+  <div class="wrap">
+    <p class="kicker">Comece por aqui</p>
+    <h2>Para quem é este guia</h2>
+    <p class="lead">Você ouviu falar de trabalho embarcado, quer entender como funciona e não sabe por onde começar. Ou já pesquisou bastante e ainda tem medo de pagar um curso na ordem errada ou cair em golpe. O guia organiza, em poucas páginas, o que o @petroleo.podcast mostra no perfil.</p>
+    <div class="grid2">
+      <div class="box yes">
+        <h3>É para você se</h3>
+        <ul>
+          <li>está começando e não sabe qual função escolher;</li>
+          <li>está pesquisando antes de gastar com curso;</li>
+          <li>trabalha em hotelaria, cozinha, construção, indústria ou logística e quer entender a ponte para o mar;</li>
+          <li>quer fugir de golpe e de curso comprado na ordem errada.</li>
+        </ul>
+      </div>
+      <div class="box no">
+        <h3>Ainda não é para você se</h3>
+        <ul>
+          <li>procura emprego garantido: este guia, como qualquer material honesto, não garante vaga;</li>
+          <li>já embarca e quer conteúdo técnico avançado;</li>
+          <li>quer pular os cursos obrigatórios.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE TEM DENTRO -->
+<section class="cream">
+  <div class="wrap">
+    <p class="kicker">14 páginas · edição 2026</p>
+    <h2>O que tem dentro</h2>
+    <div class="cards">
+      <div class="card"><span class="pg">Página 3</span><h3>O mar em uma página</h3><p>Tipos de unidade (plataforma fixa, FPSO, semissubmersível, navio-sonda, autoelevatória e embarcação de apoio), onshore x offshore e as duas portas de entrada.</p></div>
+      <div class="card"><span class="pg">Páginas 4 a 7</span><h3>As funções de base</h3><p>Um cartão por função, com o que faz, o que costuma ser pedido e o caminho de entrada: taifeiro, camareiro e saloneiro, cozinha, homem de área, marinheiro, montador de andaime, almoxarife, a trilha da perfuração até sondador, mecânica, elétrica, instrumentação e segurança do trabalho.</p></div>
+      <div class="card"><span class="pg">Páginas 8 e 9</span><h3>Os cursos</h3><p>CBSP, T-HUET/CA-EBS, NR-37 e ASO, as três camadas de cursos e uma tabela de quem costuma precisar de quê, função por função.</p></div>
+      <div class="card"><span class="pg">Páginas 10 e 11</span><h3>Brasil x exterior</h3><p>Normas, certificações, escalas (14x14, 21x21 e 28x28), idioma e forma de contratação, lado a lado.</p></div>
+      <div class="card"><span class="pg">Página 12</span><h3>Dicas básicas</h3><p>Como reconhecer golpe de vaga, como organizar seus documentos, os erros que iniciantes cometem e as perguntas para fazer à escola antes de pagar um curso.</p></div>
+      <div class="card"><span class="pg">Página 13</span><h3>Checklist “Seus próximos passos”</h3><p>Para imprimir ou salvar: quatro etapas em ordem, da escolha da função à candidatura, e um espaço “Meu plano” para preencher.</p></div>
+    </div>
+    <p class="lead">Cada informação vem marcada como norma, exigência comum de empresas, prática comum ou “conferir” (sem fonte oficial confirmada). Assim você sabe o que é regra e o que precisa checar.</p>
+  </div>
+</section>
+
+<!-- PRÉVIAS -->
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">Veja por dentro</p>
+    <h2>Páginas reais do guia</h2>
+    <div class="shots">
+      <figure class="shot"><img src="pagina-4.jpg" alt="Página 4 do guia: cartões das funções de hotelaria e alimentação" width="662" height="936" loading="lazy"><figcaption><b>Página 4</b> · Hotelaria e alimentação</figcaption></figure>
+      <figure class="shot"><img src="pagina-9.jpg" alt="Página 9 do guia: tabela de quem costuma precisar de quê" width="662" height="936" loading="lazy"><figcaption><b>Página 9</b> · Quem costuma precisar de quê</figcaption></figure>
+      <figure class="shot"><img src="pagina-13.jpg" alt="Página 13 do guia: checklist Seus próximos passos" width="662" height="936" loading="lazy"><figcaption><b>Página 13</b> · Checklist “Seus próximos passos”</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE NÃO É -->
+<section>
+  <div class="wrap">
+    <p class="kicker">Com honestidade</p>
+    <h2>O que este guia não é</h2>
+    <ul class="notlist">
+      <li><b>Não é um passo a passo completo.</b> É uma visão geral para entender o setor, escolher uma função e saber o que conferir antes de gastar.</li>
+      <li><b>Não traz modelo de currículo nem preparação para entrevista.</b> Esse conteúdo está no Kit Primeiro Embarque 2026.</li>
+      <li><b>Não é lista de vagas</b> e não substitui o anúncio da vaga, que sempre manda mais do que qualquer guia.</li>
+      <li><b>Não garante vaga, entrevista, contratação ou salário.</b> É conteúdo educativo.</li>
+    </ul>
+    <div class="note-kit">
+      <b class="t">Quer o próximo passo?</b>
+      O Kit Primeiro Embarque 2026 é o passo a passo completo, do primeiro currículo ao dia do voo, com currículo offshore, entrevista, documentos e checklists. Ele está na <a href="https://petroleopodcast.github.io/petroleo-podcast-links/">página de links do Petroleo.Podcast</a>.
+    </div>
+  </div>
+</section>
+
+<!-- PRÓXIMOS PASSOS / OUTROS PRODUTOS -->
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">Para continuar</p>
+    <h2>Seu próximo passo está no link</h2>
+    <p class="lead">Depois do guia, estes são os outros materiais do Petroleo.Podcast. Todos estão na página de links, onde ficam os valores e as condições de cada um, sempre atualizados.</p>
+    <div class="prods">
+      <div class="prod"><h3>Kit Primeiro Embarque 2026</h3><p>O passo a passo completo em PDF, do primeiro currículo ao dia do voo: cursos com fonte, currículo offshore, entrevista, documentos e checklists.</p></div>
+      <div class="prod"><h3>Kit Enfermagem Offshore</h3><p>Guia para enfermeiros e técnicos de enfermagem que miram o offshore: o que a NR-37 e a Marinha exigem, Coren, cursos, ASO, currículo e golpes.</p></div>
+      <div class="prod"><h3>Jornada 30 Dias</h3><p>Caminho guiado, com tarefas curtas e conteúdo liberado aos poucos: carreira, currículo, entrevista e LinkedIn.</p></div>
+      <div class="prod"><h3>Revisão de Currículo e LinkedIn Offshore</h3><p>Serviço individual: currículo e LinkedIn reescritos para a função que você quer no offshore, com uma rodada de ajustes.</p></div>
+    </div>
+    <a class="btn-outline" href="https://petroleopodcast.github.io/petroleo-podcast-links/">Ver a página de links</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="cream">
+  <div class="wrap">
+    <p class="kicker">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details open><summary>Como recebo o guia?</summary><p>O guia é um PDF. Depois da compra, a Kiwify envia o acesso ao seu e-mail, e você pode baixar e ler no celular ou no computador.</p></details>
+      <details><summary>Como é o pagamento?</summary><p>O pagamento é feito no checkout da Kiwify, plataforma de pagamentos de produtos digitais. O valor é R$ 9,90, pagamento único.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>A compra tem a garantia da Kiwify: o prazo padrão de 7 dias, conforme o direito de arrependimento previsto no Código de Defesa do Consumidor.</p></details>
+      <details><summary>Isso é uma oferta de vaga?</summary><p>Não. O guia é conteúdo educativo e independente, sem vínculo com empresas ou escolas. Ele não oferece nem garante vaga, entrevista, contratação ou salário.</p></details>
+      <details><summary>Serve para quem já trabalha embarcado?</summary><p>Não é o foco. O guia é para quem está começando ou pesquisando o offshore; quem já embarca e busca conteúdo técnico avançado não vai encontrar isso aqui.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="dark final" id="comprar">
+  <div class="wrap center">
+    <h2>Comece pelo começo</h2>
+    <p class="lead">14 páginas para entender as funções de entrada, os cursos, o Brasil e o exterior e dar o primeiro passo na ordem certa.</p>
+    <div class="price"><span class="v">R$ 9,90</span><span class="n">pagamento único · PDF entregue pela Kiwify</span></div>
+    <div class="cta-row"><a class="btn checkout" href="#comprar">Quero o guia</a></div>
+    <p class="fine">Garantia da Kiwify: 7 dias. Conteúdo educativo, sem promessa de emprego.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="logo-branca.png" alt="Petróleo Podcast" width="301" height="430" loading="lazy">
+    <p class="disc">Conteúdo educativo, sem promessa de emprego.</p>
+    <p>@petroleo.podcast · <a href="https://petroleopodcast.github.io/petroleo-podcast-links/">Página de links</a></p>
+    <p>Guia Offshore do Zero · edição 2026</p>
+  </div>
+</footer>
+
+<script>
+  // Aplica o link de checkout definido no topo da página a todos os botões.
+  document.querySelectorAll('a.checkout').forEach(function (a) { a.href = window.CHECKOUT_KIWIFY; });
+</script>
+</body>
+</html>
